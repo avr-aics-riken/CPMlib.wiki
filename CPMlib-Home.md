@@ -70,14 +70,14 @@ buildid 20120709_0900
 
 
 ### Version 1.0.2                 27 June 2012
-(1) Add asynchronus communication for user's guide
+- Add the explanation of asynchronous communication for user's guide
 
-(2) Correction of domain decomposition information in a fie format
+- Correction of domain decomposition information in a fie format
 
-(3) Change the specification of cpm_ParaManager::VoxelInit
+- Change the specification of cpm_ParaManager::VoxelInit
 
 ### Version 1.0.1                 25 June 2012
-・Change order of X_MINUS,...,Z_PLUS
+- Change order of X_MINUS,...,Z_PLUS
 
 ### Version 1.0.0                 18 June 2012
-・Initial release
+- Initial release
