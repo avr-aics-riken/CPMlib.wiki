@@ -37,12 +37,11 @@ Yasuhiro Kawashima
 - Improve redundant coding of the algorithm to determine the number of division automatically.
 
 
-### Version 1.0.4   2012-07-09
+### Version 1.0.4   `2012-07-09`
 
-- cpm-unameシェルスクリプトの修正
+- Modification of a cpm-uname shell script
 
-- configure時のFortran90コンパイラコマンド指定に関する追記（User's guide）
-	FC，FCFLAGS環境変数を使用する旨を記述．
+- Add the description of compiler command of Fortran90（User's guide）
 
 
 ### Version 1.0.3   2012-07-03
