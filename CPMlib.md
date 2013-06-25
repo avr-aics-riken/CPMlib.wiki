@@ -1,7 +1,7 @@
 ##
 
 Overview of CPMlib - Cartesian Partition Manager library
-==================
+------------------
 
 CPMlib is a C++ class library to efficiently assist the development of unsteady physical 
 simulators. This library provides functions such as the management of partitioned subdomains 
@@ -12,19 +12,23 @@ Prerequisite
 - MPI library
 - Text parsing library
 
-## COPYRIGHT
+COPYRIGHT
+---------
 Copyright (C) 2012-2013 Institute of Industrial Science, The University of Tokyo.
 All rights reserved.
 
-## LICENSE
+LICENSE
+-------
 BSD (2-clause) License 
 
-## CONTRIBUTORS
+CONTRIBUTORS
+------------
 Kenji    Ono
 
 Yasuhiro Kawashima
 
-## RELEASE
+RELEASE
+-------
 
 ### Version 1.0.9   `2013-05-02`
 - Add a LISENCE file
