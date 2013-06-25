@@ -1,3 +1,4 @@
+##
 
 Overview of CPMlib - Cartesian Partition Manager library
 ==================
@@ -7,7 +8,7 @@ simulators. This library provides functions such as the management of partitione
 by domain decomposition method and wrapper functions for neighbor and global communications.
 
 Prerequisite
-============
+------------
 - MPI library
 - Text parsing library
 
