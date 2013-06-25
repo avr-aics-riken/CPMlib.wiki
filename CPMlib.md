@@ -21,7 +21,7 @@ All rights reserved.
 
 License
 -------
-BSD (2-clause) License 
+BSD (2-clause) License  http://en.wikipedia.org/wiki/BSD_licenses
 
 
 Prerequisite
