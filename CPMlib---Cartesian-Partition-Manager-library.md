@@ -1,4 +1,5 @@
-Overview of CPMlib - Cartesian Partition Manager library
+
+Overview of CPMlib
 ==================
 
 CPMlib is a C++ class library to efficiently assist the development of unsteady physical 
