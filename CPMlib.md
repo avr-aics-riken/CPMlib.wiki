@@ -34,8 +34,8 @@ Release
 -------
 
 - Version 1.0.9   `2013-05-02`
-# Add a LISENCE file
--- Correction of user's guide
+ - Add a LISENCE file
+ - Correction of user's guide
 
 - Version 1.0.8   `2013-04-03`
 -- Add ActiveSubdomain related files
