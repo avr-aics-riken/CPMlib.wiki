@@ -32,6 +32,22 @@ Prerequisite
 
 Release
 -------
+- Version 1.0.11  `2013-06-27`
+ - Change configure.ac
+  - TP_CFLAGS=`$TP_DIR/bin/tp-config --cflags`
+  - TP_LDFLAGS=`$TP_DIR/bin/tp-config --libs`
+  - remove TP_LIBS from configure.ac & cpm-config.in
+  - PM_CFLAGS=`$PM_DIR/bin/pm-config --cflags`
+  - PM_LDFLAGS=`$PM_DIR/bin/pm-config --libs`
+  - remove PM_LIBS from configure.ac & cpm-config.in
+
+- Version 1.0.10  `2013-06-27`
+ - Add PMlib option to configure.
+ - Correction of manual.
+ - Correction of TextParser archive name -lTP.
+ - Correction of cpm-config.
+ - Correction of config_cpm.sh
+ - Change archive name to libCPM.a
 
 - Version 1.0.9   `2013-05-02`
  - Add a LISENCE file
