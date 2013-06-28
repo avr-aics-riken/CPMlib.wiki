@@ -32,6 +32,11 @@ Prerequisite
 
 Release
 -------
+- Version 1.1.0   2013-06-28
+ - Introduce a function to decide the number of division size of a computational domain. This method is pure virtual function.
+ - virtual int DecideGregion();
+ - @todo Implementation of example. The division method is taken from FFVC.
+
 - Version 1.0.11  `2013-06-27`
  - Change configure.ac
   - TP_CFLAGS=`$TP_DIR/bin/tp-config --cflags`
