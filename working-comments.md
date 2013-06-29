@@ -5,4 +5,4 @@
 - r11 update to 1.0.12  READMEなどの修正
 - CPMlib-1.1.0のタグが残ったまま
 - r11 からexperimental branchを作成
-- r12をexp. brahchで実験的な実装をテスト
+- r12をexp. brahchで実験的な実装をテスト >> tag:CPMlib-1.0.13
