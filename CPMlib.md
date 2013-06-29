@@ -32,10 +32,8 @@ Prerequisite
 
 Release
 -------
-- Version 1.1.0   `2013-06-28`
- - Introduce a function to decide the number of division size of a computational domain. This method is pure virtual function.
- - virtual int DecideGregion();
- - @todo Implementation of example. The division method is taken from FFVC.
+- Version 1.0.12  `2013-06-29`
+ - update README,...
 
 - Version 1.0.11  `2013-06-27`
  - Change configure.ac
@@ -93,3 +91,11 @@ Release
 
 - Version 1.0.0   `2012-06-18`
  - Initial release 
+
+
+Experimental branch
+-------------------
+- Version 1.0.13   `2013-06-29`
+ - Introduce a function to decide the number of division size of a computational domain. This method is pure virtual function.
+ - virtual int DecideGregion();
+ - @todo Implementation of example. The division method is taken from FFVC.
