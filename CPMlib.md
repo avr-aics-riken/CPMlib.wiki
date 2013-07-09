@@ -24,8 +24,8 @@ License
 BSD (2-clause) License  http://en.wikipedia.org/wiki/BSD_licenses
 
 
-Prerequisite
-------------
+Software Requirement
+--------------------
 - MPI library
 - Text parsing library
 
