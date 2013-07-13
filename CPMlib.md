@@ -1,10 +1,6 @@
-##
 
-Outline of Cartesian Partition Manager library
-------------------
-CPMlib is a C++ class library to efficiently assist the development of unsteady physical 
-simulators. This library provides functions such as the management of partitioned subdomains 
-by domain decomposition method and wrapper functions for neighbor and global communications.
+Cartesian Partition Manager library is a C++ class library to efficiently assist the development of unsteady physical simulators. This library provides functions such as the management of partitioned subdomains 
+by domain decomposition method, wrapper functions for neighbor and global communications and other utilities to help building applications.
 
 
 Contributors
@@ -32,6 +28,13 @@ Software Requirement
 
 Release
 -------
+
+- Version 1.1.1   `2013-07-13`
+ - Update configure.ac for link issue for GNU compiler
+
+- Version 1.1.0   `2013-07-12`
+ - Edit configure.ac for a wrapper compiler, change install option
+
 - Version 1.0.12  `2013-06-29`
  - update README,...
 
