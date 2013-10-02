@@ -27,6 +27,9 @@ Software Requirement
 
 Release
 -------
+- Version 1.1.4   `2013-10-02`
+ - modify configure.ac for CPM special flag
+
 - Version 1.1.3   `2013-10-02`
  - include mpi.h before stdio.h to suppress error message #error "SEEK_SET is #defined but must not be for the C++ binding of MPI"
 
