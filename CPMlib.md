@@ -27,6 +27,9 @@ Software Requirement
 
 Release
 -------
+- Version 1.1.5   `2013-10-30`
+ - update chk-uname, add Marvericks
+
 - Version 1.1.4   `2013-10-02`
  - modify configure.ac for CPM special flag
 
