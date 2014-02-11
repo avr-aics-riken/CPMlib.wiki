@@ -27,6 +27,9 @@ Software Requirement
 
 Release
 -------
+- Version 1.1.6   `2014-02-11`
+ - update configure.ac to add CC
+
 - Version 1.1.5   `2013-10-30`
  - update chk-uname, add Marvericks
 
