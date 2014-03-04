@@ -27,6 +27,9 @@ Software Requirement
 
 Release
 -------
+- Version 1.1.7   `2014-03-04`
+ - change output format for cpm-config --version
+
 - Version 1.1.6   `2014-02-11`
  - update configure.ac to add CC
 
