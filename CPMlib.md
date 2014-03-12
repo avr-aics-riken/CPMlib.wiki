@@ -27,6 +27,9 @@ Software Requirement
 
 Release
 -------
+- Version 1.1.8   `2014-03-12`
+ - update domain decomposition algorithm
+
 - Version 1.1.7   `2014-03-04`
  - change output format for cpm-config --version
 
