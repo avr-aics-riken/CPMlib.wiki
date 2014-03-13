@@ -27,6 +27,9 @@ Software Requirement
 
 Release
 -------
+- Version 1.2.0   `2014-03-13`
+ - bug fix for 1.1.9
+
 - Version 1.1.9   `2014-03-12`
  - enhance domain decomposition algorithm
 
