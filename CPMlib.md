@@ -10,7 +10,10 @@ Contributors
 
 Copyright
 ---------
-Copyright (C) 2012-2013 Institute of Industrial Science, The University of Tokyo.
+Copyright (C) 2012-2014 Institute of Industrial Science, The University of Tokyo.
+All rights reserved.
+
+Copyright (C) 2014 Advanced Institute for Computational Science, RIKEN.
 All rights reserved.
 
 
