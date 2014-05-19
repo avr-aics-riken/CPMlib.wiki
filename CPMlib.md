@@ -31,6 +31,9 @@ Software Requirement
 Release
 -------
 
+- Version 1.2.2   `2014-05-19`
+ - suppress f90 example
+
 - Version 1.2.1   `2014-03-19`
  - enhance algorithm of domain decomposition
 
