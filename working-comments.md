@@ -1,3 +1,8 @@
+2015-07-25
+----------
+- Version1に1系を保存
+- Version2のLMR系はmaster
+
 2013-06-29
 ----------
 - 6/28にr11をコミット（usr_TPdomainの実験的な実装）> tag:CPMlib-1.1.0
