@@ -11,3 +11,6 @@
 - CPMlib-1.1.0のタグが残ったまま
 - r11 からexperimental branchを作成
 - r12をexp. brahchで実験的な実装をテスト >> tag:CPMlib-1.0.13
+-- Introduce a function to decide the number of division size of a computational domain. This method is pure virtual function.
+-- virtual int DecideGregion();
+-- @todo Implementation of example. The division method is taken from FFVC.
