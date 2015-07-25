@@ -14,6 +14,6 @@
 
 > *Introduce a function to decide the number of division size of a computational domain. This method is pure virtual function.
 
-2.virtual int DecideGregion();
+> *virtual int DecideGregion();
 
-3.@todo Implementation of example. The division method is taken from FFVC.
+> *@todo Implementation of example. The division method is taken from FFVC.
